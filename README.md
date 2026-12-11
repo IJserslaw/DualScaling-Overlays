@@ -1,8 +1,12 @@
 # DualScaling-Overlays
 RTSS / RivaTuner Overlay
 ## Overview
-**DualScaling** is a collection of minimalistic and detailed overlay presets for **RTSS**, designed to track performance primarily for **LSFG Dual-GPU** builds, supports both **Dedicated** and **Integrated** GPUs
+**DualScaling**  is a collection of minimalistic and detailed overlay presets for **RTSS**, designed to track performance primarily on **LSFG Dual-GPU** builds
+
+Supports both **Dedicated** and **Integrated** GPUs
+
 Also can be used to benchmark performance of an **SLI/Crossfire** config, dedicated **PhysX** card etc.
+
 But nothing stops you from using it with **Single-GPU**
 # Installation
 ## Prerequisites
