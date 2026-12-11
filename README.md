@@ -1,18 +1,18 @@
 # DualScaling-Overlays
 RTSS / RivaTuner Overlay
 ## Overview
-DualScaling is a collection of minimalistic and detailed overlay presets for RTSS, designed to track performance primarily for LSFG Dual-GPU builds, supports both Dedicated and Integrated GPUs
-Also can be used to benchmark performance of an SLI/Crossfire config, dedicated PhysX card etc.
-But nothing stops you from using it with Single-GPU
+**DualScaling** is a collection of minimalistic and detailed overlay presets for **RTSS**, designed to track performance primarily for **LSFG Dual-GPU** builds, supports both **Dedicated** and **Integrated** GPUs
+Also can be used to benchmark performance of an **SLI/Crossfire** config, dedicated **PhysX** card etc.
+But nothing stops you from using it with **Single-GPU**
 # Installation
 ## Prerequisites
 ### ◉ RivaTuner Statistics Server (RTSS)
-This overlay presets were made for RTSS, so you need to install it first
-It can be bundled together with MSI Afterburner, or you can download it separately from:
+This overlay presets were made for **RTSS**, so you need to install it first
+It can be bundled together with **MSI Afterburner**, or you can download it separately from:
 
 https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/
 ### ◉ HWiNFO64
-For some features in "DualScaling64" and "DualScalingC&T" you will need Hwinfo64
+For some features in **"DualScaling64"** and **"DualScalingC&T"** presets you will need HWiNFO64
 You can download it from:
 
 https://www.hwinfo.com/download/
