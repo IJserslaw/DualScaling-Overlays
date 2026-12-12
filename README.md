@@ -28,6 +28,8 @@ After installing it:
 4) And turn on **"Shared Memory Support"**
 ## Installation of DualScaling
 Download latest **DualScaling** release, and open/extract .zip archive
+
+Also, you can use included readme.txt as a guide to my presets
 ### ◉ Step 1:
 Paste folder **"Plugins"** inside of your RTSS folder
 - Path to it should look like this: `C:\Program Files (x86)\RivaTuner Statistics Server`
