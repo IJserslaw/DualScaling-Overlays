@@ -12,27 +12,28 @@ But nothing stops you from using it with **Single-GPU**
 ## Prerequisites
 ### ◉ RivaTuner Statistics Server (RTSS)
 This overlay presets were made for **RTSS**, so you need to install it first
+
 It can be bundled together with **MSI Afterburner**, or you can download it separately from:
 
 https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/
 ### ◉ HWiNFO64
 For some features in **"DualScaling64"** and **"DualScalingC&T"** presets you will need HWiNFO64
+
 You can download it from:
 
 https://www.hwinfo.com/download/
 
-After installing it:
-1) Launch HWiNFO64 with **Sensors**
-2) Click on the **Cog** buttun (Configure Settings)
-3) Go to **"Main Settings"**
-4) And turn on **"Shared Memory Support"**
+Then, run HWiNFO64 with sensors, and turn on "Shared Memory Support":
+1) Click on the **Cog** button (Configure Settings)
+2) Go to **"Main Settings"**
+3) And turn on **"Shared Memory Support"**
 ## Installation of DualScaling
 Download latest **DualScaling** release, and open/extract .zip archive
 
 Also, you can use included readme.txt as a guide to my presets
 ### ◉ Step 1:
 Paste folder **"Plugins"** inside of your RTSS folder
-- Path to it should look like this: `C:\Program Files (x86)\RivaTuner Statistics Server`
+- Path to it may look like this: `C:\Program Files (x86)\RivaTuner Statistics Server`
 ### ◉ Step 2:
 Run **RTSS.exe**, and do next things:
 
@@ -64,3 +65,16 @@ Run **RTSS.exe**, and do next things:
 - **"DualScaling64"** - More detailed, require manual adjustments, needs **HWiNFO64** for some features (Use it only if you familiar with **OverlayEditor.dll**)
 
 - **"DualScalingC&T"** - Optional preset, meant to be merged into **"DualScaling64"**
+## Optional
+**"DualScalingC&T"** are additional presets, that can be merged to other presets (eg. "DualScaling64")
+
+To add one of them:
+1) Go to **"Layouts"** and click **"Merge"** (Ctrl+M)
+2) Choose one of **"DualScalingC&T"** presets
+3) Automatic core detection:
+- (a)  Run **HWiNFO64** for automatic core layout detection
+- (b) Override core count in **"Data sources"** (Ctrl+D)
+4) Remove unwanted layers to keep it clean
+5) Save your preset as separate file to keep any changes (Ctrl+Shift+S)
+
+(Only **"Bars"** and **"Graphs"** can automatically detect your CPU core layout using HWiNFO64/Override)
