@@ -8,7 +8,7 @@ Supports both **Dedicated** and **Integrated** GPUs
 Also can be used to benchmark performance of an **SLI/Crossfire** config, dedicated **PhysX** card etc.
 
 But nothing stops you from using it with **Single-GPU**
-### DualScaling64:
+### DualScaling64 (and "DualScalingC&T - Bars"):
 ![](images/DS-64.png)
 ### DualScalingMini - Style 1:
 ![](images/DS-Mini_Style_1.png)
